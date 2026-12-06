@@ -10,7 +10,7 @@ public unsafe partial struct ma_noise
 
     public ma_lcg lcg;
 
-    [NativeTypeName("__AnonymousRecord_miniaudio_L10265_C5")]
+    [NativeTypeName("__AnonymousRecord_miniaudio_L10280_C5")]
     public _state_e__Union state;
 
     public void* _pHeap;
@@ -22,11 +22,11 @@ public unsafe partial struct ma_noise
     public partial struct _state_e__Union
     {
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10267_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10282_C9")]
         public _pink_e__Struct pink;
 
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10273_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10288_C9")]
         public _brownian_e__Struct brownian;
 
         public unsafe partial struct _pink_e__Struct

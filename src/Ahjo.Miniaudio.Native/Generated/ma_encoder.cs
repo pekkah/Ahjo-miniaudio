@@ -25,14 +25,14 @@ public unsafe partial struct ma_encoder
 
     public void* pInternalEncoder;
 
-    [NativeTypeName("__AnonymousRecord_miniaudio_L10149_C5")]
+    [NativeTypeName("__AnonymousRecord_miniaudio_L10164_C5")]
     public _data_e__Union data;
 
     [StructLayout(LayoutKind.Explicit)]
     public partial struct _data_e__Union
     {
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10151_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10166_C9")]
         public _vfs_e__Struct vfs;
 
         public unsafe partial struct _vfs_e__Struct

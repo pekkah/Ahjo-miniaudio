@@ -6,22 +6,22 @@ public partial struct ma_resource_manager_data_supply
 {
     public ma_resource_manager_data_supply_type type;
 
-    [NativeTypeName("__AnonymousRecord_miniaudio_L10407_C5")]
+    [NativeTypeName("__AnonymousRecord_miniaudio_L10422_C5")]
     public _backend_e__Union backend;
 
     [StructLayout(LayoutKind.Explicit)]
     public partial struct _backend_e__Union
     {
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10409_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10424_C9")]
         public _encoded_e__Struct encoded;
 
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10414_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10429_C9")]
         public _decoded_e__Struct decoded;
 
         [FieldOffset(0)]
-        [NativeTypeName("__AnonymousRecord_miniaudio_L10423_C9")]
+        [NativeTypeName("__AnonymousRecord_miniaudio_L10438_C9")]
         public _decodedPaged_e__Struct decodedPaged;
 
         public unsafe partial struct _encoded_e__Struct

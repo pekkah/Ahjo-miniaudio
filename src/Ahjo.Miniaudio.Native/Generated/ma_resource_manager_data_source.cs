@@ -4,7 +4,7 @@ namespace Ahjo.Miniaudio.Native;
 
 public partial struct ma_resource_manager_data_source
 {
-    [NativeTypeName("__AnonymousRecord_miniaudio_L10497_C5")]
+    [NativeTypeName("__AnonymousRecord_miniaudio_L10512_C5")]
     public _backend_e__Union backend;
 
     [NativeTypeName("ma_uint32")]
