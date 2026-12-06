@@ -26,6 +26,8 @@ public unsafe partial struct ma_engine_node
 
     public ma_atomic_float volume;
 
+    public float oldVolume;
+
     public float pitch;
 
     public float oldPitch;
@@ -41,7 +43,7 @@ public unsafe partial struct ma_engine_node
     [NativeTypeName("ma_uint32")]
     public uint pinnedListenerIndex;
 
-    [NativeTypeName("__AnonymousRecord_miniaudio_L11187_C5")]
+    [NativeTypeName("__AnonymousRecord_miniaudio_L11203_C5")]
     public _fadeSettings_e__Struct fadeSettings;
 
     [NativeTypeName("ma_bool8")]

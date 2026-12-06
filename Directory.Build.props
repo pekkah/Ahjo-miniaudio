@@ -19,7 +19,7 @@
          review of the diff. Ahjo.Miniaudio.Native.Tests asserts that the
          loaded library reports exactly this version.
          See https://github.com/mackron/miniaudio/releases. -->
-    <MiniaudioVersion>0.11.25</MiniaudioVersion>
+    <MiniaudioVersion>0.11.26</MiniaudioVersion>
     <!-- Preprocessor defines applied to BOTH the native compile (cmake) and
          the binding generator (ClangSharp), defined once here so they cannot
          drift. Several MA_NO_* / MA_ENABLE_* switches change public struct
